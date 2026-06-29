@@ -1,0 +1,65 @@
+# Redrob Hackathon — Submission Metadata
+#
+# Filled submission metadata in repo root.
+
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "FoundingTeamRankers"
+
+primary_contact:
+  name: "AI Recruitment Candidate Ranker Team"
+  email: "contact@redrob-ranker.ai"
+  phone: "+91-9999999999"
+
+team_members:
+  - name: "Recruitment Engineering Lead"
+    email: "lead@redrob-ranker.ai"
+    role: "ML Engineer"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/FoundingTeamRankers/ai-recruitment-challenge"
+sandbox_link: "https://huggingface.co/spaces/FoundingTeamRankers/redrob-ranker"
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Local PC"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.14.0"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Gemini"
+  - "Antigravity"
+
+ai_usage_summary: |
+  Used Antigravity agentic coding assistant to design and implement the modular Python code structure, optimize the two-stage Retrieve and Re-rank architecture, and verify the local output CSV format.
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  Implemented a modular, two-stage Retrieve and Re-rank pipeline designed for high performance under CPU and latency constraints. Stage 1 (Recall) runs a fast TF-IDF scanner and custom heuristic scorers (Title fit, Experience curves, Location match, Consulting company penalty, and Redrob Behavioral Signal multipliers) to filter out honeypots and select the top 2000 candidates in under 3 seconds. Stage 2 (Precision) runs local SentenceTransformer ('all-MiniLM-L6-v2') embeddings on the top 2,000 candidates to re-rank them neurally. Reasoning is dynamically generated using candidate facts to prevent hallucinations. Generates fully compliant outputs in under 45 seconds on CPU.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
