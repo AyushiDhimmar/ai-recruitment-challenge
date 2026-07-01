@@ -4,40 +4,41 @@ __pycache__/
 *$py.class
 *.so
 .Python
-env/
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
 
 # Virtual Environment
 venv/
 .venv/
 ENV/
 
-# Large Hackathon Data
-*.jsonl
+# Build
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# Datasets
+datasets/
+India_runs_data_and_ai_challenge/
 *.gz
 *.zip
 __MACOSX/
-India_runs_data_and_ai_challenge/
 
-# Generated Outputs
+# Large challenge data
+candidates.jsonl
+
+# Allow small sample dataset
+!candidates_small.jsonl
+
+# Generated outputs
 *.csv
 *.npz
+*.tmp
+*.log
 
-# IDEs
+# IDE
 .vscode/
 .idea/
+
+# OS
 .DS_Store
+Thumbs.db

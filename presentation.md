@@ -6,7 +6,7 @@
 ## Slide 1: Title Slide
 * **Title**: Intelligent Candidate Discovery & Ranking System
 * **Subtitle**: Finding the Perfect Senior AI Engineer (Founding Team)
-* **Team**: FoundingTeamRankers
+* **Team / Participant**: Ayushi Dhimmar
 * **Vibe**: Modern Recruiting Tech, Production-Oriented Systems, Offline Scalability
 
 ---
