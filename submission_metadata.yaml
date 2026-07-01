@@ -21,7 +21,7 @@ team_members:
 # Code and reproducibility
 # ============================================================================
 github_repo: "https://github.com/AyushiDhimmar/ai-recruitment-challenge"
-sandbox_link: "TBD - awaiting organizer deployment"
+sandbox_link: "https://ai-recruitment-challenge.streamlit.app"
 reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
 
 # ============================================================================
